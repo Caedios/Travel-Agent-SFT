@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]  # 告诉 pytest 只在 tests/ 目录下查找测试
+addopts = "-v"         # 可选，让输出更详细
+pythonpath = ["."]     # 把项目根加进 sys.path，裸 pytest 也能 import agent/mock
