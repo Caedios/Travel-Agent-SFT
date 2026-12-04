@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Travel-Agent-SFT
 
 > 一个完整的 Function Calling（工具调用）微调 Agent 系统：以旅行助手为应用场景，覆盖**数据生成 → 真实工具对话采集 → 多轮拆分 → loss mask → 模型微调 → 评测**的全流程。
@@ -285,4 +285,4 @@ python -m train.eval_test --model out/qwen3-ft
 
 - [is-Xiaoen/Agent-SFT](https://github.com/is-Xiaoen/Agent-SFT) —— 原项目，本项目参考其数据管线与训练方案
 - [Qwen3](https://github.com/QwenLM/Qwen3) / [Milvus](https://github.com/milvus-io/milvus) / [和风天气](https://dev.qweather.com/) / [高德开放平台](https://lbs.amap.com/)
->>>>>>> 954c6dc0c797ce63500d419c9f64ef540c984975
+
