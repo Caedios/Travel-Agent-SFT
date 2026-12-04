@@ -102,7 +102,11 @@ python -X utf8 -m dataprep.conversation_splitter     # 多轮拆分
 python -X utf8 -m dataprep.inspect_dataset --index 4 # loss mask 肉眼验货
 ```
 
+<<<<<<< HEAD
 **服务器（bash，双 3090）**
+=======
+**服务器（EcnuCrypto，bash，双 3090）**
+>>>>>>> 7b9d3da09aa17aa41628a5f77a31c0394da6759e
 ```bash
 export PYTHONNOUSERSITE=1                            # 隔离 ~/.local（环境纠缠教训）
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True CUDA_VISIBLE_DEVICES=1 \
