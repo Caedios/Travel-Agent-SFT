@@ -1,0 +1,39 @@
+# 环境与密钥
+.env
+
+# 模型与训练产物（不入库）
+models/
+out/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+adapter_model.safetensors
+
+# 向量数据库（可由 rag/import_travel_guides.py 重建）
+rag/milvus.db/
+
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE 与工具缓存
+.idea/
+.vscode/
+.pytest_cache/
+
+# 日志
+*.log
+logs/
+
+# 试验输出
+data/trial_out/
+
+# 系统文件
+.DS_Store
+Thumbs.db
